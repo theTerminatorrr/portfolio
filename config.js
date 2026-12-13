@@ -58,7 +58,7 @@ window.PORTFOLIO_DATA = {
         { name: "Natural Language Processing", icon: "emoji", emoji: "💬" },
         { name: "Large Language Models", icon: "emoji", emoji: "💬" },
         { name: "Data Structures & Algorithms", icon: "emoji", emoji: "🗂️" }
-       ]
+      ]
     },
 
     {
@@ -69,6 +69,8 @@ window.PORTFOLIO_DATA = {
         { name: "Digital Image Processing", icon: "emoji", emoji: "🖼️" },
         { name: "Large Language Models", icon: "emoji", emoji: "💬" },
         { name: "Agentic AI", icon: "emoji", emoji: "🤖" },
+        { name: "Multimodal Machine Learning", icon: "emoji", emoji: "🔗" },
+
       ]
     },
 
@@ -93,7 +95,6 @@ window.PORTFOLIO_DATA = {
         { name: "Computer Vision", icon: "emoji", emoji: "🔎" },
         { name: "Generative AI", icon: "emoji", emoji: "🎨" },
         { name: "Digital Signal Processing", icon: "emoji", emoji: "📡" },
-        { name: "Multimodal Machine Learning", icon: "emoji", emoji: "🔗" },
         { name: "Applied AI Engineering", icon: "emoji", emoji: "⚙️" }
       ]
     },
