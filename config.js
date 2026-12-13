@@ -75,8 +75,8 @@ window.PORTFOLIO_DATA = {
     {
       group: "Computational Foundations",
       items: [
-        { name: "Computational Theory", icon: "emoji", emoji: "📐" },
         { name: "Data Structures & Algorithms", icon: "emoji", emoji: "🗂️" },
+        { name: "Computational Theory", icon: "emoji", emoji: "📐" },
         { name: "Operating Systems", icon: "emoji", emoji: "💻" },
         { name: "Computer Networks", icon: "emoji", emoji: "🌐" },
         { name: "Database Management Systems", icon: "emoji", emoji: "🗄️" },
@@ -210,7 +210,7 @@ window.PORTFOLIO_DATA = {
       category: "Tools",
       featured: true
     },
-    
+
     {
       title: "Grambondhon",
       description:
