@@ -57,8 +57,7 @@ window.PORTFOLIO_DATA = {
         { name: "Deep Learning", icon: "emoji", emoji: "🤖" },
         { name: "Large Language Models", icon: "emoji", emoji: "💬" },
         { name: "Data Structures & Algorithms", icon: "emoji", emoji: "🗂️" },
-        { name: "Computational Theory", icon: "emoji", emoji: "📐" },
-      ]
+       ]
     },
 
     {
