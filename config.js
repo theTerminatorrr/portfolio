@@ -55,8 +55,9 @@ window.PORTFOLIO_DATA = {
       group: "Core Expertise",
       items: [
         { name: "Deep Learning", icon: "emoji", emoji: "🤖" },
+        { name: "Natural Language Processing", icon: "emoji", emoji: "💬" },
         { name: "Large Language Models", icon: "emoji", emoji: "💬" },
-        { name: "Data Structures & Algorithms", icon: "emoji", emoji: "🗂️" },
+        { name: "Data Structures & Algorithms", icon: "emoji", emoji: "🗂️" }
        ]
     },
 
