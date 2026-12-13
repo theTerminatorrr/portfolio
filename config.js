@@ -88,7 +88,6 @@ window.PORTFOLIO_DATA = {
       group: "Currently Exploring",
       items: [
         { name: "Responsible AI", icon: "emoji", emoji: "⚖️" },
-        { name: "Natural Language Processing", icon: "emoji", emoji: "💬" },
         { name: "Cloud Computing", icon: "emoji", emoji: "☁️" },
         { name: "Reinforcement Learning", icon: "emoji", emoji: "🎮" },
         { name: "Computer Vision", icon: "emoji", emoji: "🔎" },
