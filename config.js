@@ -199,15 +199,16 @@ window.PORTFOLIO_DATA = {
   /* ---------------- PROJECTS ---------------- */
 
   projects: [
+    
     {
-      title: "PDF to Markdown Converter",
+      title: "Heart Disease Detection",
       description:
-        "A simple tool to convert PDF files to Markdown format, preserving the structure and content.",
-      image: "assets/md.jpg",
-      stack: ["JavaScript", "Markdown"],
-      github: "https://github.com/theTerminatorrr/MarkDown/",
-      link: "https://theterminatorrr.github.io/MarkDown/",
-      category: "Tools",
+        "An interactive logistic regression classifier that estimates cardiac risk from patient data, paired with a simple web interface for entering values and viewing the prediction.",
+      image: "assets/heart.jpg",
+      stack: ["Python", "Logistic Regression", "KNN"],
+      github: "https://github.com/theTerminatorrr/Heart-Disease-Detection",
+      link: "https://theterminatorrr.github.io/Heart-Disease-Detection/",
+      category: "Machine Learning",
       featured: true
     },
 
@@ -253,16 +254,17 @@ window.PORTFOLIO_DATA = {
     },
 
     {
-      title: "Heart Disease Detection",
+      title: "PDF to Markdown Converter",
       description:
-        "An interactive logistic regression classifier that estimates cardiac risk from patient data, paired with a simple web interface for entering values and viewing the prediction.",
-      image: "assets/heart.jpg",
-      stack: ["Python", "Logistic Regression", "KNN"],
-      github: "https://github.com/theTerminatorrr/Heart-Disease-Detection",
-      link: "https://theterminatorrr.github.io/Heart-Disease-Detection/",
-      category: "Machine Learning",
+        "A simple tool to convert PDF files to Markdown format, preserving the structure and content.",
+      image: "assets/md.jpg",
+      stack: ["JavaScript", "Markdown"],
+      github: "https://github.com/theTerminatorrr/MarkDown/",
+      link: "https://theterminatorrr.github.io/MarkDown/",
+      category: "Tools",
       featured: true
     },
+    
   ],
 
 
@@ -306,8 +308,7 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  /* ---------------- ACHIEVEMENTS ----------------
-     Empty on purpose — awards, hackathons, certificates go here. */
+  /* ---------------- ACHIEVEMENTS ---------------- */
   achievements:
     [
 
