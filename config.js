@@ -200,6 +200,19 @@ window.PORTFOLIO_DATA = {
 
   projects: [
     
+    /*
+        {
+          title: " ",
+          description:
+            " ",
+          image: " ",
+          stack: [" ", " "],
+          github: " ",
+          link: " ",
+          category: " ",
+          featured:  
+        },
+    */
     {
       title: "Exoplanet Finder",
       description:
@@ -276,7 +289,7 @@ window.PORTFOLIO_DATA = {
       category: "Tools",
       featured: true
     },
-    
+
   ],
 
 
