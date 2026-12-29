@@ -201,6 +201,18 @@ window.PORTFOLIO_DATA = {
   projects: [
     
     {
+      title: "Exoplanet Finder",
+      description:
+        "A Machine Learning model that predicts the existence of exoplanets based on stellar data, aiding astronomers in the search for planets beyond our solar system.",
+      image: "assets/exofind.jpg",
+      stack: ["Python", "Logistic Regression", "KNN"],
+      github: "https://github.com/theTerminatorrr/Exo-Find",
+      link: "https://theterminatorrr.github.io/Exo-Find/",
+      category: "Machine Learning",
+      featured: true
+    },
+
+    {
       title: "Heart Disease Detection",
       description:
         "An interactive logistic regression classifier that estimates cardiac risk from patient data, paired with a simple web interface for entering values and viewing the prediction.",
