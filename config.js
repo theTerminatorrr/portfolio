@@ -205,7 +205,7 @@ window.PORTFOLIO_DATA = {
       description:
         "A Machine Learning model that predicts the existence of exoplanets based on stellar data, aiding astronomers in the search for planets beyond our solar system.",
       image: "assets/exofind.jpg",
-      stack: ["Python", "Logistic Regression", "KNN"],
+      stack: ["Python", "Convolutional Neural Network"],
       github: "https://github.com/theTerminatorrr/Exo-Find",
       link: "https://theterminatorrr.github.io/Exo-Find/",
       category: "Machine Learning",
