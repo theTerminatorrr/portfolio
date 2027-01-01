@@ -258,7 +258,7 @@ window.PORTFOLIO_DATA = {
       title: "ProjectPulse",
       description:
         "ProjectPulse gives Team Leaders a place to break work into tasks, gives Members a clear list of what's due, and gives Teachers a live view of every team's progress — with feedback.",
-      image: "assets/projectpulse.jpg",
+      image: "assets/1798654840739.jpg",
       stack: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/theTerminatorrr/ProjectPulse",
       link: "https://theterminatorrr.github.io/ProjectPulse/",
@@ -270,7 +270,7 @@ window.PORTFOLIO_DATA = {
       title: "Student Marks Predictor",
       description:
         "A Machine Learning model that predicts student marks based on various factors, providing insights for educators and students.",
-      image: "assets/mark.jpg",
+      image: "assets/1798620250523.jpg",
       stack: ["Python ", "Random Forest"],
       github: "https://github.com/theTerminatorrr/Student-Marks-Predictor",
       link: "https://markpredict.vercel.app/",
